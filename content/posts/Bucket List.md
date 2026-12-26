@@ -71,7 +71,7 @@ related:
 	- *3 - Book - Cave Diving
 	- 4 - Book - 101 Things
 	- 5 - Book - Calling ET 
-	- 6 - Book - Death, Time & Reality 
+	- 6 - Book - Time, Death, & Reality 
 	- 7 - Apocalypse? 
 	- 8?
 	- 9? 

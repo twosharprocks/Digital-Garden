@@ -24,7 +24,7 @@ Development
 - Book - Cave Diving
 - Book - 101 Things
 - Book - Calling ET
-- Book - Death, Time & Reality
+- Book - Time, Death, & Reality
 - Book - Futurism & Work
 - Book - Apocalypse
 - Book - Information Theory

@@ -9,7 +9,7 @@ param(
 #   .\sync.ps1 -VaultPath 'D:\Obsidian\Digital-Garden'
 
 # Set GitHub repo URL (HTTPS form shown; you can use SSH if you prefer)
-$myrepo = 'https://github.com/twosharprocks/digitalgarden.git'
+$myrepo = 'https://github.com/twosharprocks/Digital-Garden.git'
 
 # Set error handling
 $ErrorActionPreference = 'Stop'

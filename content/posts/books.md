@@ -23,5 +23,5 @@ Book - Apocalypse
 Book - 101 Things
 Book - Futurism & Work
 Book - Information Theory
-Book - Death, Time & Reality
+Book - Time, Death, & Reality
 
