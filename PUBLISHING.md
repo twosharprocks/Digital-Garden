@@ -15,6 +15,6 @@ Website images are reading previews; use the original vault attachment for full-
 
 # Separate vaults
 
-Run the existing sync.ps1 publisher for Digital-Garden. Only its 1 - Published folder supplies site notes. Catalog records belong in Karst-Database. The garden rejects catalog records and converts Obsidian links to verified public Karst records. Unpublished destinations remain plain text. Shared embeds need a local attachment in each vault.
+Run the existing sync.ps1 publisher for Digital-Garden. Only its 1 - Published folder supplies site notes. Catalog records belong in Cave-Index. The garden rejects catalog records and converts Obsidian links to verified public Karst records. Unpublished destinations remain plain text. Shared embeds need a local attachment in each vault.
 
 The separate Karst publisher maintains the protected summaries and attachment manifest. The website still checks protected identities, attachment decisions, generated output and outgoing history. Use -SkipPush for a local website build.

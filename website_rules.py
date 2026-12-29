@@ -32,12 +32,12 @@ class WebsiteRules:
   def public_link(m):
    query=parse_qs(urlsplit(m[2]).query)
    target,_,fragment=query.get('file',[''])[0].partition('#')
-   if query.get('vault')!=['Karst-Database'] or not target.startswith('1 - Published/'):
+   if query.get('vault')!=['Cave-Index'] or not target.startswith('1 - Published/'):
     return m[1]
    path=routes.get(Path(target).stem)
    if not path or path not in managed or not path.startswith('Records/'):
     raise ValueError('Karst link awaiting verified publication: '+target)
-   url='https://github.com/twosharprocks/Karst-Database/blob/main/'+quote(path,safe='/')
+   url='https://github.com/twosharprocks/Cave-Index/blob/main/'+quote(path,safe='/')
    if fragment:url+='#'+quote(fragment.lower().replace(' ','-'),safe='-')
    return '['+m[1]+']('+url+')'
   for key,text in self.texts.items():
@@ -102,7 +102,7 @@ class WebsiteRules:
    alias=match[2].split('|',1)[1] if '|' in match[2] else path.stem
    if alias.isdigit():alias=path.stem
    image=embedded and path.suffix.lower() in {'.webp','.svg','.heic'}
-   prefix='https://raw.githubusercontent.com/twosharprocks/Karst-Database/' if image else 'https://github.com/twosharprocks/Karst-Database/blob/'
+   prefix='https://raw.githubusercontent.com/twosharprocks/Cave-Index/' if image else 'https://github.com/twosharprocks/Cave-Index/blob/'
    return ('!' if image else '')+'['+alias.replace('[','\\[').replace(']','\\]')+']('+prefix+self.karst_revision+'/'+quote(by_sha[digest],safe='/')+')'
   self.root.mkdir(parents=True,exist_ok=True);expected={}
   for name,text in self.texts.items():

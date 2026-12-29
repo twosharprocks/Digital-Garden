@@ -8,7 +8,7 @@ tags:
   - script
 related:
   - "[[Scripts]]"
-  - "[Vanuatu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vanuatu.md)"
+  - "[Vanuatu](https://github.com/twosharprocks/Cave-Index/blob/main/Records/Regions/Vanuatu.md)"
   - "[[Trips - Ideas]]"
   - "[[Exploration]]"
   - "Cave Data Ideas"

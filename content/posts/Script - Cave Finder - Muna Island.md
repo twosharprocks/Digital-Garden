@@ -8,7 +8,7 @@ tags:
   - script
 related:
   - "[[Scripts]]"
-  - "[Sulawesi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sulawesi.md)"
+  - "[Sulawesi](https://github.com/twosharprocks/Cave-Index/blob/main/Records/Regions/Sulawesi.md)"
   - "[[Trips - Ideas]]"
   - "[[Exploration]]"
   - "Cave Data Ideas"
